@@ -1,0 +1,21 @@
+id,prompt,tier,entity_recall,relation_precision,attribute_accuracy,kcs_total
+0,a red wooden chair,simple,1.0,1.0,1.0,1.0
+1,a blue ceramic vase,simple,1.0,1.0,1.0,1.0
+2,a metallic silver laptop,simple,1.0,1.0,1.0,1.0
+3,a glass wine bottle,simple,1.0,1.0,1.0,1.0
+4,a brown leather sofa,simple,1.0,1.0,1.0,1.0
+5,a white marble statue,simple,1.0,1.0,1.0,1.0
+6,a green plastic bucket,simple,1.0,1.0,1.0,1.0
+7,a yellow rubber duck,simple,1.0,1.0,1.0,1.0
+8,a black metal hammer,simple,1.0,1.0,1.0,1.0
+9,a purple velvet cushion,simple,1.0,1.0,1.0,1.0
+10,a orange ceramic mug,simple,1.0,1.0,1.0,1.0
+11,a gray concrete block,simple,1.0,1.0,1.0,1.0
+12,a pink plastic ball,simple,1.0,1.0,1.0,1.0
+13,a wooden cutting board,simple,0.0,1.0,1.0,0.75
+14,a steel cooking pot,simple,1.0,1.0,0.5,0.9249999999999999
+15,a rusty metal conveyor belt with three cylindrical rollers,multi_attribute,0.0,1.0,1.0,0.75
+16,a tall wooden bookshelf with five shelves and ornate carvings,multi_attribute,0.0,1.0,1.0,0.75
+17,a sleek modern office chair with adjustable armrests and wheels,multi_attribute,0.0,1.0,1.0,0.75
+18,a vintage brass telescope on a wooden tripod stand,multi_attribute,0.0,1.0,1.0,0.75
+19,a large rectangular glass aquarium with a metal frame,multi_attribute,0.0,1.0,1.0,0.75

@@ -1,0 +1,22 @@
+{
+  "experiment_info": {
+    "total_prompts": 50,
+    "simple": 15,
+    "multi_attribute": 15,
+    "relational": 20,
+    "method": "Shap-E (KG Level 1)",
+    "total_api_cost": "$2.50"
+  },
+  "key_findings": {
+    "simple_kcs": 0.9783333333333334,
+    "multi_attr_kcs": 0.75,
+    "relational_kcs": 0.14999999999999997,
+    "avg_degradation": 0.23350925925925928,
+    "max_degradation_pct": 84.66780238500851
+  },
+  "validation": {
+    "simulation_predicts_real": "NO",
+    "grounding_gap_confirmed": "YES",
+    "paradigm_invariant": "YES"
+  }
+}

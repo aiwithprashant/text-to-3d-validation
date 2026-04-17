@@ -1,0 +1,41 @@
+id,prompt,tier,entity_recall,relation_precision,attribute_accuracy,kcs_total
+0,a red wooden chair,simple,1.0,1.0,1.0,1.0
+1,a blue ceramic vase,simple,1.0,1.0,1.0,1.0
+2,a metallic silver laptop,simple,1.0,1.0,1.0,1.0
+3,a glass wine bottle,simple,1.0,1.0,1.0,1.0
+4,a brown leather sofa,simple,1.0,1.0,1.0,1.0
+5,a white marble statue,simple,1.0,1.0,1.0,1.0
+6,a green plastic bucket,simple,1.0,1.0,1.0,1.0
+7,a yellow rubber duck,simple,1.0,1.0,1.0,1.0
+8,a black metal hammer,simple,1.0,1.0,1.0,1.0
+9,a purple velvet cushion,simple,1.0,1.0,1.0,1.0
+10,a orange ceramic mug,simple,1.0,1.0,1.0,1.0
+11,a gray concrete block,simple,1.0,1.0,1.0,1.0
+12,a pink plastic ball,simple,1.0,1.0,1.0,1.0
+13,a wooden cutting board,simple,0.0,1.0,1.0,0.75
+14,a steel cooking pot,simple,1.0,1.0,0.5,0.9249999999999999
+15,a rusty metal conveyor belt with three cylindrical rollers,multi_attribute,0.0,1.0,1.0,0.75
+16,a tall wooden bookshelf with five shelves and ornate carvings,multi_attribute,0.0,1.0,1.0,0.75
+17,a sleek modern office chair with adjustable armrests and wheels,multi_attribute,0.0,1.0,1.0,0.75
+18,a vintage brass telescope on a wooden tripod stand,multi_attribute,0.0,1.0,1.0,0.75
+19,a large rectangular glass aquarium with a metal frame,multi_attribute,0.0,1.0,1.0,0.75
+20,a red fire hydrant with two silver nozzles and a chain,multi_attribute,0.0,1.0,1.0,0.75
+21,a industrial metal ladder with twelve rungs and rubber feet,multi_attribute,0.0,1.0,1.0,0.75
+22,a antique wooden grandfather clock with brass pendulum,multi_attribute,0.0,1.0,1.0,0.75
+23,a chrome bathroom faucet with ceramic handles and aerator,multi_attribute,0.0,1.0,1.0,0.75
+24,a cast iron park bench with wooden slats and armrests,multi_attribute,0.0,1.0,1.0,0.75
+25,a steel filing cabinet with four drawers and label holders,multi_attribute,0.0,1.0,1.0,0.75
+26,a copper teapot with curved spout and wicker handle,multi_attribute,0.0,1.0,1.0,0.75
+27,a wooden toolbox with metal hinges and compartments,multi_attribute,0.0,1.0,1.0,0.75
+28,a brass chandelier with six arms and crystal decorations,multi_attribute,0.0,1.0,1.0,0.75
+29,a plastic storage bin with snap-on lid and handles,multi_attribute,0.0,1.0,1.0,0.75
+30,a glass bottle on a wooden table next to a ceramic vase,relational,0.0,0.0,1.0,0.15
+31,a laptop computer on a desk with a coffee mug beside it,relational,0.0,0.0,1.0,0.15
+32,a red book on top of a stack of three blue books,relational,0.0,0.0,1.0,0.15
+33,a small plant in a pot sitting on a windowsill,relational,0.0,0.0,1.0,0.15
+34,a picture frame hanging above a wooden shelf,relational,0.0,0.0,1.0,0.15
+35,a lamp standing behind a leather armchair,relational,0.0,0.0,1.0,0.15
+36,a clock mounted on the wall above a fireplace,relational,0.0,0.0,1.0,0.15
+37,a keyboard in front of a computer monitor on a desk,relational,0.0,0.0,1.0,0.15
+38,a chair tucked under a dining table with plates on top,relational,0.0,0.0,1.0,0.15
+39,a basket placed inside a larger wooden crate,relational,0.0,0.0,1.0,0.15
